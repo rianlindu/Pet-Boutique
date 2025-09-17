@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+.banner-top-container {
+    max-width: 250px;
+    color: #3c184e
+}
+
+.banner-top-container p {
+    font-size: 35px;
+    margin-bottom: 0 0 5px 0;
+
+}
+
+.banner-top-container img {
+    width: 30px;
+    margin-right: 5px;
+}
